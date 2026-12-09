@@ -1,0 +1,58 @@
+about = "The API key is checked before it is kept, a number before a code is asked for, and the key can be changed again"
+
+[[step]]
+see = "Telegram (unofficial)"
+
+[[step]]
+type = "12ab"
+
+[[step]]
+tap = "Continue"
+
+[[step]]
+see = "Check the API ID and hash: Telegram does not know this key"
+
+[[step]]
+key = "backspace"
+
+[[step]]
+key = "backspace"
+
+[[step]]
+type = "34567"
+
+[[step]]
+tap = "32 letters and digits"
+
+[[step]]
+type = "0123456789abcdef"
+
+[[step]]
+key = "enter"
+
+[[step]]
+see = "Check the API ID and hash: Telegram does not know this key"
+
+[[step]]
+type = "0123456789ABCDEF"
+
+[[step]]
+tap = "Continue"
+
+[[step]]
+see = "Phone number"
+
+[[step]]
+type = "+998 90"
+
+[[step]]
+tap = "Next"
+
+[[step]]
+see = "Check the number: with its country's code, as +998 90 123 45 67"
+
+[[step]]
+tap = "Change the API key"
+
+[[step]]
+see = "1234567"

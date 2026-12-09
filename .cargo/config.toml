@@ -1,0 +1,4 @@
+[net]
+# bek-sdk's repository may be private: cargo fetches it with git itself,
+# which has the credentials.
+git-fetch-with-cli = true

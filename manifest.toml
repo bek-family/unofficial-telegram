@@ -1,0 +1,20 @@
+name = "unofficial-telegram"
+version = "0.1.0"
+needs = ["storage"]
+network = [
+    "https://pluto.web.telegram.org",
+    "https://venus.web.telegram.org",
+    "https://aurora.web.telegram.org",
+    "https://vesta.web.telegram.org",
+    "https://flora.web.telegram.org",
+]
+
+[title]
+en = "Telegram (unofficial)"
+uz = "Telegram (norasmiy)"
+ru = "Telegram (неофициальный)"
+
+[about]
+en = "Your Telegram chats, signed in with an API key of your own: an unofficial client, text messages for now"
+uz = "Telegram chatlaringiz, oʻzingizning API kalitingiz bilan: norasmiy mijoz, hozircha matnli xabarlar"
+ru = "Ваши чаты Telegram с вашим собственным API-ключом: неофициальный клиент, пока только текст"

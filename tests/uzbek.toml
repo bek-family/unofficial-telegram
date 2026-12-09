@@ -1,0 +1,18 @@
+about = "In Uzbek and dark, the door asks for the API key and says what is wrong with it"
+locale = "uz-UZ"
+dark = true
+
+[[step]]
+see = "Telegram (norasmiy)"
+
+[[step]]
+see = "Davom etish"
+
+[[step]]
+type = "1"
+
+[[step]]
+tap = "Davom etish"
+
+[[step]]
+see = "API ID va hashʼni tekshiring: Telegram bu kalitni tanimaydi"

@@ -1,0 +1,43 @@
+[package]
+name = "unofficial-telegram"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+# An app is a workspace of its own, wherever its folder is.
+[workspace]
+
+[dependencies]
+bek-sdk = { git = "https://github.com/bek-family/bek-sdk" }
+# Telegram's protocol, MTProto, without its sockets: its messages sealed
+# and opened, its authorization key made, and its API's types (grammers).
+grammers-mtproto = "0.12"
+grammers-tl-types = "0.12"
+grammers-crypto = "0.12"
+# The random half of the password's proof (2FA), from the device.
+getrandom = "0.4"
+# What is kept between runs: the account's key and the API's.
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+
+# Telegram's test servers reached from this machine, for the tests that
+# need them (run with `--ignored`); not on the phone.
+[target.'cfg(not(target_family = "wasm"))'.dev-dependencies]
+ureq = "3"
+
+[profile.release]
+opt-level = "s"
+panic = "abort"
+lto = true
+strip = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
